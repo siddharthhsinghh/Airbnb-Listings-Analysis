@@ -17,7 +17,6 @@ An end-to-end exploratory data analysis of Airbnb listings to uncover what drive
 - [Tech Stack](#-tech-stack)
 - [Project Structure](#-project-structure)
 - [How to Run](#-how-to-run)
-- [Author](#-author)
 
 ---
 
